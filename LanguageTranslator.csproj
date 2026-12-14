@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Lingua.Desktop</RootNamespace>
+    <AssemblyName>Lingua.Desktop</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="TesseractOCR" Version="5.5.6" />
+    <PackageReference Include="TesseractOCR.Languages.ChineseSimplified" Version="1.0.0" />
+    <PackageReference Include="TesseractOCR.Languages.English" Version="1.0.0" />
+    <PackageReference Include="TesseractOCR.Languages.Filipino" Version="1.0.0" />
+    <PackageReference Include="TesseractOCR.Languages.French" Version="1.0.0" />
+    <PackageReference Include="TesseractOCR.Languages.Japanese" Version="1.0.0" />
+    <PackageReference Include="TesseractOCR.Languages.Korean" Version="1.0.0" />
+    <PackageReference Include="TesseractOCR.Languages.Portuguese" Version="1.0.0" />
+    <PackageReference Include="TesseractOCR.Languages.SpanishCastilian" Version="1.0.0" />
+  </ItemGroup>
+</Project>
